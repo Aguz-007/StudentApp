@@ -144,7 +144,7 @@ function App() {
 
   </div>
   {updateMode ? (
-    <button type="button" className="btn btn-warning m-3" onClick={updateStudent}>Update Student</button>
+    <button type="button" className="btn btn-warning m-3" onClick={updateStudent}>Edit Update Student</button>
   ) : ( 
   <button type="button" className="btn btn-primary m-3" onClick={addStudent}>Add Student</button>)}
 
